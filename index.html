@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //         <!-- 1. Запросить у пользователя его возраст и определить, кем он
+        // является: ребенком (0–2), подростком (12–18), взрослым
+        // (18_60) или пенсионером (60– ...). -->
+        // let age = parseInt(prompt("enter your age: "))
+        // if (age >= 0 && age <= 2) {
+        //     alert("child")
+        // }
+        // else if (age >= 12 && age <= 18) {
+        //     alert("teenager")
+        // }
+        // else if (age >= 18 && age <= 60) {
+        //     alert("adult")
+        // }
+        // else if (age >= 60 && age <= 100) {
+        //     alert("pensioner")
+        // }
+        // else {
+        //     alert("error")
+        // }
+
+        //         2. Запросить у пользователя число от 0 до 9 и вывести ему
+        // спецсимвол, который расположен на этой клавише (1–!,
+        // 2–@, 3–# и т. д).
+        // let num = parseInt(prompt("enter number 0-9: "))
+        // if (num == 1) {
+        //     alert("!")
+        // }
+        // else if (num == 2) {
+        //     alert("@")
+        // }
+        // else if (num == 3) {
+        //     alert("#")
+        // }
+        // else if (num == 4) {
+        //     alert("$")
+        // }
+        // else if (num == 5) {
+        //     alert("%")
+        // }
+        // else if (num == 6) {
+        //     alert("^")
+        // }
+        // else if (num == 7) {
+        //     alert("&")
+        // }
+        // else if (num == 8) {
+        //     alert("*")
+        // }
+        // else if (num == 9) {
+        //     alert("(")
+        // }
+        // else if (num == 10) {
+        //     alert(")")
+        // }
+
+        //         4. Запросить у пользователя год и проверить, високосный он
+        // или нет. Високосный год либо кратен 400, либо кратен 4 и
+        // при этом не кратен 100.
+        // let year = parseInt(prompt("enter year: "))
+        // if(year % 400 == 0 && year % 4 == 0)
+        // {
+        //      alert("leap year")
+        // }
+        // else if(year % 100 != 0)
+        // {
+        //     alert("leap year")
+        // }
+        // else
+        // {
+        //     alert("not leap year")
+        // }
+
+        //         6.Написать конвертор валют. Пользователь вводит количество USD,
+        // выбирает, в какую валюту хочет перевести: EUR,
+        // UAN или AZN, и получает в ответ соответствующую сумму
+        // let usd = parseFloat(prompt("enter sum usd:"))
+        // let ch = prompt(" uah\n azn\n eur")
+        // let result
+        // if (ch == "uah") {
+        //     result = usd * 41.23
+        //     alert(result)
+        // }
+        // else if (ch == "azn") {
+        //     result = usd * 1.7
+        //     alert(result)
+        // }
+        // else if (ch == "eur") {
+        //     result = usd * 0.85
+        //     alert(result)
+        // }
+        // else
+        // {
+        //     alert("error")
+        // }
+
+        //         7. Запросить у пользователя сумму покупки и вывести сумму
+        // к оплате со скидкой: от 200 до 300 – скидка будет 3%, от 300
+        // до 500 – 5%, от 500 и выше – 7%.
+
+        // let sum = parseInt(prompt("enter sum purchase: "))
+        // if (200 <= sum && sum <= 300 ) {
+        //     alert(sum*3/100 + " you got a 3% discount")
+        // }
+        // else if (300 <= sum && sum <= 500) {
+        //     alert(sum*5/100 + " you got a 5% discount")
+        // }
+        // else if (500 <= sum && sum <= 700) {
+        //     alert(sum*7/100 + " you got a 7% discount")
+        // }
+        // else {
+        //     alert(sum)
+        // }
+
+        //         8. Запросить у пользователя длину окружности и периметр
+        // квадрата. Определить, может ли такая окружность поместиться в указанный квадрат.
+        // let circle = parseInt(prompt("enter length circle: "))
+        // let square = parseInt(prompt("enter perimetr square: "))
+        // let radius = circle / (2 * square)
+        // let side = square / 4
+        // if (2 * radius <= side)
+        // {
+        //     alret("circle will fit into the square")
+        // }
+        // else
+        // {
+        //     alert("error")
+        // }
+
+        //         9. Задать пользователю 3 вопроса, в каждом вопросе по 3 варианта ответа. 
+        // За каждый правильный ответ начисляется 2 балла. После вопросов выведите 
+        // пользователю количество набранных баллов.
+        let ball = 0
+        let question_1 = prompt("какая самая большая планета в Солнечной системе?\n 1) Юпитер\n2) Сатурн\n3) Нептун\n")
+        if (question_1 == "Юпитер") {
+            alert(ball =+ 1 + " correct")
+        }
+        else {
+            alert("error")
+        }
+        let question_2 = prompt("какая планета ближе всего к Солнцу\n 1) Венера\n2) Земля\n3) Меркурий\n")
+        if (question_2 == "Меркурий") {
+            alert(ball =+ 1 + " correct")
+        }
+        else {
+            alert("error")
+        }
+        let question_3 = prompt("какой цвет получается при смешении синего и жёлтого?\n 1) Красный\n2) Зелёный\n3) Фиолетовый\n")
+        if (question_3 == "Зелёный") {
+            alert(ball =+ 1 + " correct")
+        }
+        else {
+            alert("error")
+        }
+        alert("result: " + ball)
+
+    </script>
+</body>
+
+</html>
